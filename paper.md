@@ -8,414 +8,167 @@ tags:
   - Isoform Diversity
   - Metagenomics
 authors:
-  - name: "Liedewei Van de Vondel"
+  - name: "Liedewei Van de Vondel^1^"
     orcid: 0000-0003-2214-5908
-    affiliation: "1"
-  - name: "Ilaha Huseynli"
+  - name: "Ilaha Huseynli^2^"
     orcid: 0009-0008-6275-0233
-    affiliation: "2"
-  - name: "Gerald McCollam"
+  - name: "Gerald McCollam^3^"
     orcid: 0000-0001-5963-0769
-    affiliation: "3"
-  - name: "Vy Dang"
+  - name: "Vy Dang^4^"
     orcid: 0009-0009-6825-967X
-    affiliation: "4"
-  - name: "Fangfei Guo"
+  - name: "Fangfei Guo^5^"
     orcid: 0000-0003-1356-3622
-    affiliation: "5"
-  - name: "Mahrukh Saddiquee"
+  - name: "Mahrukh Saddiquee^6^"
     orcid: 0009-0001-5953-9460
-    affiliation: "6"
-  - name: "Numrah Fadra"
-    affiliation: "7"
-  - name: "Abrar Abir"
+  - name: "Numrah Fadra^7^"
+  - name: "Abrar Abir^8^"
     orcid: 0000-0002-2375-4134
-    affiliation: "8"
-  - name: "Miguel Angel Trejo Acosta"
-    affiliation: "9"
-  - name: "Amit Shenoy"
+  - name: "Miguel Angel Trejo Acosta^9^"
+  - name: "Amit Shenoy^10^"
     orcid: 0009-0005-6354-4253
-    affiliation: "10"
-  - name: "Bishnu Adhikari"
+  - name: "Bishnu Adhikari^11^"
     orcid: 0000-0003-3423-7340
-    affiliation: "11"
-  - name: "Daniel P. Agustinho"
+  - name: "Daniel P. Agustinho^12^"
     orcid: 0000-0003-2242-4798
-    affiliation: "12"
-  - name: "Elbay Aliyev"
+  - name: "Elbay Aliyev^13^"
     orcid: 0000-0002-6469-1854
-    affiliation: "13"
-  - name: "Hiba Ben Aribi"
+  - name: "Hiba Ben Aribi^14^"
     orcid: 0000-0001-9547-8725
-    affiliation: "14"
-  - name: "Garrison Arner"
-    affiliation: "13, 15"
-  - name: "Akshay Kumar Avvaru"
+  - name: "Garrison Arner^13,15^"
+  - name: "Akshay Kumar Avvaru^16^"
     orcid: 0000-0003-4698-9363
-    affiliation: "16"
-  - name: "Muteeba Azhar"
+  - name: "Muteeba Azhar^17^"
     orcid: 0009-0006-8152-9855
-    affiliation: "17"
-  - name: "Don A. Baldwin"
+  - name: "Don A. Baldwin^18^"
     orcid: 0000-0002-1853-9253
-    affiliation: "18"
-  - name: "Nilabja Bhattacharjee"
+  - name: "Nilabja Bhattacharjee^19^"
     orcid: 0009-0007-7752-6990
-    affiliation: "19"
-  - name: "Anna Sokolova"
+  - name: "Anna Sokolova^20^"
     orcid: 0009-0000-5733-9994
-    affiliation: "20"
-  - name: "Jennifer Lu"
+  - name: "Jennifer Lu^21^"
     orcid: 0000-0001-9167-2002
-    affiliation: "21"
-  - name: "Keri Callegari"
+  - name: "Keri Callegari^22^"
     orcid: 0000-0003-1433-6659
-    affiliation: "22"
-  - name: "Maria Fernanda Cardenas"
-    affiliation: "23"
-  - name: "Steven Chen"
+  - name: "Maria Fernanda Cardenas^23^"
+  - name: "Steven Chen^24^"
     orcid: 0009-0002-8669-6178
-    affiliation: "24"
-  - name: "Nikhil Damle"
+  - name: "Nikhil Damle^25^"
     orcid: 0009-0006-6976-0157
-    affiliation: "25"
-  - name: "Harriet Dashnow"
+  - name: "Harriet Dashnow^13^"
     orcid: 0000-0001-8433-6270
-    affiliation: "13"
-  - name: "Eric. T. Dawson"
+  - name: "Eric. T. Dawson^26^"
     orcid: 0000-0001-5448-1653
-    affiliation: "26"
-  - name: "German Demidov"
+  - name: "German Demidov^27^"
     orcid: 0000-0001-9075-4276
-    affiliation: "27"
-  - name: "Neda Ghohabi Esfahani"
+  - name: "Neda Ghohabi Esfahani^28^"
     orcid: 0000-0003-0539-4603
-    affiliation: "28"
-  - name: "Oluwaseun Akinsulire"
+  - name: "Oluwaseun Akinsulire^29^"
     orcid: 0009-0007-7589-866X
-    affiliation: "29"
-  - name: "Joseph Fass"
+  - name: "Joseph Fass^30^"
     orcid: 0000-0001-9410-6647
-    affiliation: "30"
-  - name: "Qichen Fu"
+  - name: "Qichen Fu^31^"
     orcid: 0000-0003-3291-3157
-    affiliation: "31"
-  - name: "Gavin Monahan"
+  - name: "Gavin Monahan^32^"
     orcid: 0000-0001-5062-5963
-    affiliation: "32"
-  - name: "Muiz M. Hamza"
-    affiliation: "33"
-  - name: "MD Shakhaowat Hossain"
+  - name: "Muiz M. Hamza^33^"
+  - name: "MD Shakhaowat Hossain^34^"
     orcid: 0000-0003-3366-8720
-    affiliation: "34"
-  - name: "Kobe Howcroft"
+  - name: "Kobe Howcroft^35^"
     orcid: 0009-0008-6971-3531
-    affiliation: "35"
-  - name: "Ayman Hussein"
-    affiliation: "36"
-  - name: "Ahyeon Hwang"
+  - name: "Ayman Hussein^36^"
+  - name: "Ahyeon Hwang^37^"
     orcid: 0000-0002-4686-3077
-    affiliation: "37"
-  - name: "Alisa Iakupova"
+  - name: "Alisa Iakupova^38^"
     orcid: 0000-0002-9452-4010
-    affiliation: "38"
-  - name: "Bharati Jadhav"
-    affiliation: "39"
-  - name: "Senthilkumar Kailasam"
+  - name: "Bharati Jadhav^39^"
+  - name: "Senthilkumar Kailasam^40^"
     orcid: 0000-0002-2816-8222
-    affiliation: "40"
-  - name: "Linh Nguyen"
+  - name: "Linh Nguyen^41^"
     orcid: 0000-0003-0568-6139
-    affiliation: "41"
-  - name: "Divya Kalra"
+  - name: "Divya Kalra^42^"
     orcid: 0000-0001-6580-3785
-    affiliation: "42"
-  - name: "Taimoor Khan"
+  - name: "Taimoor Khan^43^"
     orcid: 0000-0003-4357-1041
-    affiliation: "43"
-  - name: "Daniil A. Khlebnikov"
+  - name: "Daniil A. Khlebnikov^44^"
     orcid: 0009-0009-1965-1202
-    affiliation: "44"
-  - name: "Natalie Kokroko"
+  - name: "Natalie Kokroko^45^"
     orcid: 0009-0007-5548-9287
-    affiliation: "45"
-  - name: "Garth Kong"
+  - name: "Garth Kong^46^"
     orcid: 0000-0001-5262-5406
-    affiliation: "46"
-  - name: "Jędrzej Kubica"
+  - name: "Jędrzej Kubica^47^"
     orcid: 0000-0001-7037-3900
-    affiliation: "47"
-  - name: "Chantera Lazard"
+  - name: "Chantera Lazard^48^"
     orcid: 0009-0006-1367-3812
-    affiliation: "48"
-  - name: "Alexander W. Lehr"
+  - name: "Alexander W. Lehr^49^"
     orcid: 0009-0004-8708-4741
-    affiliation: "49"
-  - name: "Yunjia Liu"
+  - name: "Yunjia Liu^50^"
     orcid: 0009-0008-3584-9879
-    affiliation: "50"
-  - name: "Suhasini Lulla"
+  - name: "Suhasini Lulla^5^"
     orcid: 0000-0002-7739-2589
-    affiliation: "5"
-  - name: "Lynn Ly"
+  - name: "Lynn Ly^51^"
     orcid: 0000-0001-6321-8996
-    affiliation: "51"
-  - name: "Medhat Mahmoud"
+  - name: "Medhat Mahmoud^42^"
     orcid: 0000-0002-2553-4231
-    affiliation: "42"
-  - name: "Sina Majidian"
+  - name: "Sina Majidian^52,53^"
     orcid: 0000-0001-5345-6982
-    affiliation: "52, 53"
-  - name: "Tuneer R. Mallick"
+  - name: "Tuneer R. Mallick^54^"
     orcid: 0009-0009-3302-6710
-    affiliation: "54"
-  - name: "Cecilia Mathó"
+  - name: "Cecilia Mathó^55^"
     orcid: 0000-0002-5935-8731
-    affiliation: "55"
-  - name: "Rajarshi Mondal"
-    affiliation: "56"
-  - name: "Katrina Newcomer"
+  - name: "Rajarshi Mondal^56^"
+  - name: "Katrina Newcomer^57^"
     orcid: 0009-0001-8419-1005
-    affiliation: "57"
-  - name: "Phuc Nguyen"
-    affiliation: "58"
-  - name: "Michael Olufemi"
+  - name: "Phuc Nguyen^58^"
+  - name: "Michael Olufemi^59^"
     orcid: 0000-0003-4525-3995
-    affiliation: "59"
-  - name: "Carlo Pecoraro"
-    affiliation: "60"
-  - name: "Ryan King Perez"
+  - name: "Carlo Pecoraro^60^"
+  - name: "Ryan King Perez^61^"
     orcid: 0009-0009-8107-7344
-    affiliation: "61"
-  - name: "Susanne P. Pfeifer"
+  - name: "Susanne P. Pfeifer^62^"
     orcid: 0000-0003-1378-2913
-    affiliation: "62"
-  - name: "Francesco Picchi"
+  - name: "Francesco Picchi^63^"
     orcid: 0009-0002-7500-3049
-    affiliation: "63"
-  - name: "Felix Quintana"
+  - name: "Felix Quintana^64^"
     orcid: 0009-0006-4701-2967
-    affiliation: "64"
-  - name: "Suraj Nario Ramchand"
+  - name: "Suraj Nario Ramchand^65^"
     orcid: 0000-0002-3195-1111
-    affiliation: "65"
-  - name: "Priti Rooj"
+  - name: "Priti Rooj^66^"
     orcid: 0009-0007-5269-7865
-    affiliation: "66"
-  - name: "Ammara Saleem"
+  - name: "Ammara Saleem^67^"
     orcid: 0009-0004-3754-8907
-    affiliation: "67"
-  - name: "Arijita Sarkar"
+  - name: "Arijita Sarkar^68^"
     orcid: 0000-0002-3807-5708
-    affiliation: "68"
-  - name: "Andrew Scouten"
+  - name: "Andrew Scouten^69^"
     orcid: 0009-0004-6418-7158
-    affiliation: "69"
-  - name: "Anukrati Sharma"
+  - name: "Anukrati Sharma^70^"
     orcid: 0009-0000-2005-3204
-    affiliation: "70"
-  - name: "Abdul Shiwoku"
-    affiliation: "71, 72"
-  - name: "Tamana Sisodiya"
+  - name: "Abdul Shiwoku^71,72^"
+  - name: "Tamana Sisodiya^73^"
     orcid: 0009-0004-4831-8971
-    affiliation: "73"
-  - name: "Martín E. García Solá"
+  - name: "Martín E. García Solá^74^"
     orcid: 0000-0002-0229-8870
-    affiliation: "74"
-  - name: "Gobikrishnan Subramaniam"
+  - name: "Gobikrishnan Subramaniam^4^"
     orcid: 0009-0001-4118-7591
-    affiliation: "4"
-  - name: "Sriram Sudarsanam"
+  - name: "Sriram Sudarsanam^70^"
     orcid: 0009-0006-7562-3685
-    affiliation: "70"
-  - name: "Nhat Quang Tran"
-    affiliation: "75"
-  - name: "Jordi Valls-Margarit"
+  - name: "Nhat Quang Tran^75^"
+  - name: "Jordi Valls-Margarit^76^"
     orcid: 0000-0002-0766-0349
-    affiliation: "76"
-  - name: "Dang Khoi Vu"
+  - name: "Dang Khoi Vu^77^"
     orcid: 0009-0003-8871-5309
-    affiliation: "77"
-  - name: "Jingyue Wu"
+  - name: "Jingyue Wu^5^"
     orcid: 0000-0001-8523-2676
-    affiliation: "5"
-  - name: "Xia Wu"
+  - name: "Xia Wu^78^"
     orcid: 0009-0006-9852-812X
-    affiliation: "78"
   - name: "Aisha Yousaf"
-  - name: "Xinchang Zheng"
-    affiliation: "5"
-  - name: "Fritz J Sedlazeck"
-    affiliation: "79, 80, 3"
-  - name: "Ben Busby"
-    affiliation: "81"
+  - name: "Xinchang Zheng^5^"
+  - name: "Fritz J Sedlazeck^79,80,3^"
+  - name: "Ben Busby^81^"
 affiliations:
-  - name: "John P Hussman Institute for Human Genomics, University of Miami"
-    index: 1
-  - name: "Georgia Institute of Technology"
-    index: 2
-  - name: "Department of Computer Science, Rice University, Houston, TX, USA"
-    index: 3
-  - name: "Independent Scientist"
-    index: 4
-  - name: "Baylor College of Medicine"
-    index: 5
-  - name: "University of the Punjab Lahore, Pakistan"
-    index: 6
-  - name: "Division of Computational Biology, Quantitative Health Sciences Research,Mayo Clinic"
-    index: 7
-  - name: "Genomic Data Science Core, Sidra Medicine"
-    index: 8
-  - name: "College of Science, Northeastern University"
-    index: 9
-  - name: "Broad Institute of MIT and Harvard"
-    index: 10
-  - name: "Department of Biological Sciences, University of Alabama, Tuscaloosa, Alabama, 35487"
-    index: 11
-  - name: "Human Genome Sequencing Center, Baylor College of Medicine, Houston, Texas, USA"
-    index: 12
-  - name: "Department of Biomedical Informatics, University of Colorado Anschutz, Aurora, CO, USA"
-    index: 13
-  - name: "University El Manar Tunisia"
-    index: 14
-  - name: "Department of Computer Sciences, Metropolitan State University of Denver, Auraria, CO, USA"
-    index: 15
-  - name: "University of Colorado Anschutz"
-    index: 16
-  - name: "School of Biochemistry and Biotechnology, University of the Punjab"
-    index: 17
-  - name: "Fox Chase Cancer Center, Philadelphia PA 19111 USA"
-    index: 18
-  - name: "Indraprastha Institute of Information Technology, Delhi - 110020"
-    index: 19
-  - name: "Southern Federal University"
-    index: 20
-  - name: "Johns Hopkins School of Medicine, Baltimore, MD 21214"
-    index: 21
-  - name: "Baylor College of Medicine, Houston TX 77007"
-    index: 22
-  - name: "St Jude Children's Research Hospital"
-    index: 23
-  - name: "University of British Colombia, Life Science Institute"
-    index: 24
-  - name: "Human Genome Sequencing Center, Baylor College of Medicine"
-    index: 25
-  - name: "EarthFrame Corporation, and Phileal, LLC"
-    index: 26
-  - name: "Computational Oncology Group, Molecular Precision Oncology Program, National Center for Tumor Diseases (NCT), NCT Heidelberg, a partnership between the German Cancer Research Center (DKFZ) and Heidelberg University Hospital (UKHD), Heidelberg, Germany"
-    index: 27
-  - name: "Department of Bioengineering, Northeastern University, Boston, MA"
-    index: 28
-  - name: "Department of Biological Sciences, Louisiana State University, Baton Rouge, LA, USA"
-    index: 29
-  - name: "bioinformatics scientist (between jobs)"
-    index: 30
-  - name: "Department of Genetics, Washington University School of Medicine, St. Louis, MO 63110, USA"
-    index: 31
-  - name: "Harry Perkins Institute of Medical Research, Centre for Medical Research, The University of Western Australia, Perth, WA, 6009, Australia"
-    index: 32
-  - name: "Genomic Data Science Core, Sidra Medicine, Doha, Qatar"
-    index: 33
-  - name: "Tulane University School of Medicine, LA, USA"
-    index: 34
-  - name: "University of Michigan"
-    index: 35
-  - name: "University of Khartoum"
-    index: 36
-  - name: "Ecology, Evolution, and Marine Biology, University of California, Santa Barbara"
-    index: 37
-  - name: "Max-Delbrück- Center for Molecular Medicine, Berlin, Germany; Clinic for Pediatric Allergy, Experimental and Clinical Research Center of Max-Delbrück- Center for Molecular Medicine and Charité-Universitätsmedizin Berlin, Berlin, Germany; Humboldt University, Berlin, Germany"
-    index: 38
-  - name: "Icahn School of Medicine at Mount Sinai, NY"
-    index: 39
-  - name: "Victor Phillip Dahdaleh Institute of Genomic Medicine, Canadian Centre for Computational Genomics, Montréal, Québec, H3A 2R7, Canada"
-    index: 40
-  - name: "Ecology and Evolutionary Biology, University of Kansas"
-    index: 41
-  - name: "Baylor College of Medicine, Human Genome Sequencing Center, Houston, TX, USA"
-    index: 42
-  - name: "Khyber Medical University Peshawar, Pakistan"
-    index: 43
-  - name: "FBB MSU, VIGG RAS"
-    index: 44
-  - name: "Rice University, Computer Science Department"
-    index: 45
-  - name: "Allen Institute, Seattle, WA, USA"
-    index: 46
-  - name: "Univ. Grenoble Alpes, CNRS, UMR 5525, BCM, TIMC, 38000 Grenoble, France"
-    index: 47
-  - name: "Department of Bioinformatics, College of Science, Northeastern University 360 Huntington Ave, Boston, MA 02115"
-    index: 48
-  - name: "Brown Neuroscience Graduate Program/NIH-NINDS Graduate Partnership Program"
-    index: 49
-  - name: "Department of Psychiatry, Yale University"
-    index: 50
-  - name: "Oxford Nanopore Technologies"
-    index: 51
-  - name: "Department of Computer Science and Engineering, Chalmers University of Technology and University of Gothenburg, Gothenburg, Sweden"
-    index: 52
-  - name: "Science for Life Laboratory (SciLifeLab), Gothenburg, Sweden"
-    index: 53
-  - name: "BRIC-National Institute of Biomedical Genomics, India"
-    index: 54
-  - name: "Unidad Académica de Genética, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay."
-    index: 55
-  - name: "Department of Bioinformatics, Pondicherry University"
-    index: 56
-  - name: "University of Massachusetts Chan Medical School"
-    index: 57
-  - name: "Computational and Systems Biology, Washington University in St. Louis"
-    index: 58
-  - name: "Department of Biological Sciences, University of Massachusetts, Lowell, USA"
-    index: 59
-  - name: "Physalia-courses, Berlin, Germany"
-    index: 60
-  - name: "Molecular Virology and Microbiology, Baylor College of Medicine"
-    index: 61
-  - name: "Center for Evolution and Medicine, School of Life Sciences, Arizona State University"
-    index: 62
-  - name: "SRUC Edinburgh, UK"
-    index: 63
-  - name: "Rice University"
-    index: 64
-  - name: "Exeter University"
-    index: 65
-  - name: "University of Burdwan, West Bengal, India"
-    index: 66
-  - name: "Department of Biochemistry, Quaid-I-Azam University, Islamabad, Pakistan"
-    index: 67
-  - name: "Department of Orthopaedic Surgery, Keck School of Medicine of USC, University of Southern California (USC), Los Angeles, California, USA"
-    index: 68
-  - name: "Texas State University"
-    index: 69
-  - name: "CSIR Centre for Cellular & Molecular Biology, Hyderabad, India."
-    index: 70
-  - name: "Systems Analyst, Elevance Health"
-    index: 71
-  - name: "BS Mathematics, BS Statistics,University of Iowa"
-    index: 72
-  - name: "University of Southampton"
-    index: 73
-  - name: "ZS Associates, ZS Discovery; Departamento de Computación, Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires; Buenos Aires, Argentina"
-    index: 74
-  - name: "Singapore Management University"
-    index: 75
-  - name: "Predictive AI & data, Clinical Pharmacology and Safety Science, BioPharmaceuticals R&D, AstraZeneca, Barcelona Spain"
-    index: 76
-  - name: "School of Pharmacy, University College Cork"
-    index: 77
-  - name: "PhD student in Molecular Medicine, University of Iowa Carver College of Medicine, Iowa City, IA 52242"
-    index: 78
-  - name: "Human Genome Sequencing Center, Baylor College of Medicine, Houston, TX, USA"
-    index: 79
-  - name: "Department of Molecular and Human Genetics, Baylor College of Medicine, Houston, TX, USA"
-    index: 80
-  - name: "NVIDIA, Inc, Santa Clara, CA, USA"
-    index: 81
+  - name: "Numbered affiliations are listed below."
+    index: ""
 date: 2 December 2026
 group: "Groups 1–11"
-abstract: |
-  The eighth Pan-Structural Variation Hackathon was held at Baylor College of Medicine from August 25 to 28, 2026. It brought together computational biologists, geneticists and software developers to build open tools for the detection, benchmarking and interpretation of structural variants (SVs) and related genomic features. Eleven teams worked on projects in four areas. For long-read data quality, FoldbackHunters detects foldback artifacts in long reads without a reference, and SoMosaic characterizes false-positive somatic mosaic SV calls from Oxford Nanopore data. Three projects addressed references and graphs: one quantified how SV discovery in HG002 changes across seven successive human reference builds, another made pangenome graph construction scale linearly by building overlapping chunks in parallel and stitching them together, and Haploblock SVs mapped SVs onto human haplotype blocks across diverse populations. Two projects extended discovery beyond existing catalogs: inTRuder finds tandem repeats in long-read insertion calls without relying on a reference catalog, and Metasieve hierarchically filters metagenomic sequences to enrich ORFan proteins with no known homologs. The remaining projects applied SV and copy-number analysis to transcriptomes and cancer: IsoChimp explores isoform diversity across a chimpanzee population, SVantigen is a Nextflow workflow for SV-derived neoantigen discovery from tumor--normal data, scOnco-scorer benchmarks single-cell copy-number callers across tumor-purity series, and a Tahoe-100M project examines how drug response varies between cells of a single cell line. All code is openly available on GitHub. Together, these projects provide prototypes and benchmarks that the community can extend toward more complete and clinically interpretable SV analysis.
 cito-bibliography: paper.bib
 event: BCM_SV_8
 biohackathon_name: "8th Annual Structural Variant Hackathon at Baylor College of Medicine"
@@ -424,6 +177,12 @@ biohackathon_location: "Houston, TX, USA, 2026"
 git_url: https://github.com/collaborativebioinformatics/SV-hackathon-2026-paper
 authors_short: Liedewei Van de Vondel \emph{et al.}
 ---
+
+**Affiliations:** ^1^ John P Hussman Institute for Human Genomics, University of Miami; ^2^ Georgia Institute of Technology; ^3^ Department of Computer Science, Rice University, Houston, TX, USA; ^4^ Independent Scientist; ^5^ Baylor College of Medicine; ^6^ University of the Punjab Lahore, Pakistan; ^7^ Division of Computational Biology, Quantitative Health Sciences Research,Mayo Clinic; ^8^ Genomic Data Science Core, Sidra Medicine; ^9^ College of Science, Northeastern University; ^10^ Broad Institute of MIT and Harvard; ^11^ Department of Biological Sciences, University of Alabama, Tuscaloosa, Alabama, 35487; ^12^ Human Genome Sequencing Center, Baylor College of Medicine, Houston, Texas, USA; ^13^ Department of Biomedical Informatics, University of Colorado Anschutz, Aurora, CO, USA; ^14^ University El Manar Tunisia; ^15^ Department of Computer Sciences, Metropolitan State University of Denver, Auraria, CO, USA; ^16^ University of Colorado Anschutz; ^17^ School of Biochemistry and Biotechnology, University of the Punjab; ^18^ Fox Chase Cancer Center, Philadelphia PA 19111 USA; ^19^ Indraprastha Institute of Information Technology, Delhi - 110020; ^20^ Southern Federal University; ^21^ Johns Hopkins School of Medicine, Baltimore, MD 21214; ^22^ Baylor College of Medicine, Houston TX 77007; ^23^ St Jude Children's Research Hospital; ^24^ University of British Colombia, Life Science Institute; ^25^ Human Genome Sequencing Center, Baylor College of Medicine; ^26^ EarthFrame Corporation, and Phileal, LLC; ^27^ Computational Oncology Group, Molecular Precision Oncology Program, National Center for Tumor Diseases (NCT), NCT Heidelberg, a partnership between the German Cancer Research Center (DKFZ) and Heidelberg University Hospital (UKHD), Heidelberg, Germany; ^28^ Department of Bioengineering, Northeastern University, Boston, MA; ^29^ Department of Biological Sciences, Louisiana State University, Baton Rouge, LA, USA; ^30^ bioinformatics scientist (between jobs); ^31^ Department of Genetics, Washington University School of Medicine, St. Louis, MO 63110, USA; ^32^ Harry Perkins Institute of Medical Research, Centre for Medical Research, The University of Western Australia, Perth, WA, 6009, Australia; ^33^ Genomic Data Science Core, Sidra Medicine, Doha, Qatar; ^34^ Tulane University School of Medicine, LA, USA; ^35^ University of Michigan; ^36^ University of Khartoum; ^37^ Ecology, Evolution, and Marine Biology, University of California, Santa Barbara; ^38^ Max-Delbrück- Center for Molecular Medicine, Berlin, Germany; Clinic for Pediatric Allergy, Experimental and Clinical Research Center of Max-Delbrück- Center for Molecular Medicine and Charité-Universitätsmedizin Berlin, Berlin, Germany; Humboldt University, Berlin, Germany; ^39^ Icahn School of Medicine at Mount Sinai, NY; ^40^ Victor Phillip Dahdaleh Institute of Genomic Medicine, Canadian Centre for Computational Genomics, Montréal, Québec, H3A 2R7, Canada; ^41^ Ecology and Evolutionary Biology, University of Kansas; ^42^ Baylor College of Medicine, Human Genome Sequencing Center, Houston, TX, USA; ^43^ Khyber Medical University Peshawar, Pakistan; ^44^ FBB MSU, VIGG RAS; ^45^ Rice University, Computer Science Department; ^46^ Allen Institute, Seattle, WA, USA; ^47^ Univ. Grenoble Alpes, CNRS, UMR 5525, BCM, TIMC, 38000 Grenoble, France; ^48^ Department of Bioinformatics, College of Science, Northeastern University 360 Huntington Ave, Boston, MA 02115; ^49^ Brown Neuroscience Graduate Program/NIH-NINDS Graduate Partnership Program; ^50^ Department of Psychiatry, Yale University; ^51^ Oxford Nanopore Technologies; ^52^ Department of Computer Science and Engineering, Chalmers University of Technology and University of Gothenburg, Gothenburg, Sweden; ^53^ Science for Life Laboratory (SciLifeLab), Gothenburg, Sweden; ^54^ BRIC-National Institute of Biomedical Genomics, India; ^55^ Unidad Académica de Genética, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay.; ^56^ Department of Bioinformatics, Pondicherry University; ^57^ University of Massachusetts Chan Medical School; ^58^ Computational and Systems Biology, Washington University in St. Louis; ^59^ Department of Biological Sciences, University of Massachusetts, Lowell, USA; ^60^ Physalia-courses, Berlin, Germany; ^61^ Molecular Virology and Microbiology, Baylor College of Medicine; ^62^ Center for Evolution and Medicine, School of Life Sciences, Arizona State University; ^63^ SRUC Edinburgh, UK; ^64^ Rice University; ^65^ Exeter University; ^66^ University of Burdwan, West Bengal, India; ^67^ Department of Biochemistry, Quaid-I-Azam University, Islamabad, Pakistan; ^68^ Department of Orthopaedic Surgery, Keck School of Medicine of USC, University of Southern California (USC), Los Angeles, California, USA; ^69^ Texas State University; ^70^ CSIR Centre for Cellular & Molecular Biology, Hyderabad, India.; ^71^ Systems Analyst, Elevance Health; ^72^ BS Mathematics, BS Statistics,University of Iowa; ^73^ University of Southampton; ^74^ ZS Associates, ZS Discovery; Departamento de Computación, Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires; Buenos Aires, Argentina; ^75^ Singapore Management University; ^76^ Predictive AI & data, Clinical Pharmacology and Safety Science, BioPharmaceuticals R&D, AstraZeneca, Barcelona Spain; ^77^ School of Pharmacy, University College Cork; ^78^ PhD student in Molecular Medicine, University of Iowa Carver College of Medicine, Iowa City, IA 52242; ^79^ Human Genome Sequencing Center, Baylor College of Medicine, Houston, TX, USA; ^80^ Department of Molecular and Human Genetics, Baylor College of Medicine, Houston, TX, USA; ^81^ NVIDIA, Inc, Santa Clara, CA, USA.
+
+# Abstract
+
+The eighth Pan-Structural Variation Hackathon was held at Baylor College of Medicine from August 25 to 28, 2026. It brought together computational biologists, geneticists and software developers to build open tools for the detection, benchmarking and interpretation of structural variants (SVs) and related genomic features. Eleven teams worked on projects in four areas. For long-read data quality, FoldbackHunters detects foldback artifacts in long reads without a reference, and SoMosaic characterizes false-positive somatic mosaic SV calls from Oxford Nanopore data. Three projects addressed references and graphs: one quantified how SV discovery in HG002 changes across seven successive human reference builds, another made pangenome graph construction scale linearly by building overlapping chunks in parallel and stitching them together, and Haploblock SVs mapped SVs onto human haplotype blocks across diverse populations. Two projects extended discovery beyond existing catalogs: inTRuder finds tandem repeats in long-read insertion calls without relying on a reference catalog, and Metasieve hierarchically filters metagenomic sequences to enrich ORFan proteins with no known homologs. The remaining projects applied SV and copy-number analysis to transcriptomes and cancer: IsoChimp explores isoform diversity across a chimpanzee population, SVantigen is a Nextflow workflow for SV-derived neoantigen discovery from tumor--normal data, scOnco-scorer benchmarks single-cell copy-number callers across tumor-purity series, and a Tahoe-100M project examines how drug response varies between cells of a single cell line. All code is openly available on GitHub. Together, these projects provide prototypes and benchmarks that the community can extend toward more complete and clinically interpretable SV analysis.
 
 # Introduction
 The eighth Pan-Structural Variation Hackathon was held from August 25--28, 2026 at Baylor College of Medicine. This is a series of annual hackathons, bringing together a global community of computational biologists, geneticists, and software developers to advance the analysis of structural variation and related genomic questions[@jaryani_sixth_2025; @deb_fifth_2024; @walker_third_2022; @mc_cartney_international_2021; @dwarshuis_giab_2024]. In this study, we report the work conducted by 11 teams, whose projects addressed a range of topics related to structural variant analysis and beyond.
